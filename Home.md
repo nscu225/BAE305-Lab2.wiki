@@ -10,7 +10,7 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 # Materials
 *  A Soldering Station
 *  A Small Piece of Solder
-*  Resistors: 1 k&Omega, 2.2 k&Omega
+*  Resistors: 1 k&Omega;, 2.2 k&Omega;
 
 
 # Assembly Procedures
