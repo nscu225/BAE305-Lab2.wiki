@@ -23,7 +23,7 @@ Objective 1:
 
 2. We built the given circuit using the soldering kit
 - Place the resistors in the breadboard to mimic the circuit below
-![circuit image](https://imagekit.io/tools/asset-public-link?detail=%7B%22name%22%3A%22Picture1.jpg%22%2C%22type%22%3A%22image%2Fjpeg%22%2C%22signedurl_expire%22%3A%222028-02-06T23%3A56%3A04.156Z%22%2C%22signedUrl%22%3A%22https%3A%2F%2Fmedia-hosting.imagekit.io%2F%2F551bf0ad3c744418%2FPicture1.jpg%3FExpires%3D1833494164%26Key-Pair-Id%3DK2ZIVPTIP2VGHC%26Signature%3DI3QOCLascKitvdTT83h73N9MYbzVZRyMxYf~XO98CchXbn906I~nJAAf9p01DGCfyef5ZhwVihAKz~NWf6s0O9YegMrLGE4mzuthWzFcUPZZ~IpwrAGFCY7QGy5zhTEIu8zO2E7HnHV4WQbZDJVustr-6gBnPGa9Y-6WipxrisZOnusZCxh4vogxxOvYXqRYL2LQf1SA9hcqOdqZYN4jTkVPfq~XuWNS6~3wH779LufMEDW5~sRz8~FvZJMq3WNlkg6qMmsNzgUcDOd1F7a9o-C7F7e~yq4S3IYXAUXY8DgxapgtzkpavCzdS-OtC5haNBV6Kb~WQ-LuJgsRoxR5Tw__%22%7D)
+![]( https://imagekit.io/tools/asset-public-link?detail=%7B%22name%22%3A%22Picture1.jpg%22%2C%22type%22%3A%22image%2Fjpeg%22%2C%22signedurl_expire%22%3A%222028-02-06T23%3A56%3A04.156Z%22%2C%22signedUrl%22%3A%22https%3A%2F%2Fmedia-hosting.imagekit.io%2F%2F551bf0ad3c744418%2FPicture1.jpg%3FExpires%3D1833494164%26Key-Pair-Id%3DK2ZIVPTIP2VGHC%26Signature%3DI3QOCLascKitvdTT83h73N9MYbzVZRyMxYf~XO98CchXbn906I~nJAAf9p01DGCfyef5ZhwVihAKz~NWf6s0O9YegMrLGE4mzuthWzFcUPZZ~IpwrAGFCY7QGy5zhTEIu8zO2E7HnHV4WQbZDJVustr-6gBnPGa9Y-6WipxrisZOnusZCxh4vogxxOvYXqRYL2LQf1SA9hcqOdqZYN4jTkVPfq~XuWNS6~3wH779LufMEDW5~sRz8~FvZJMq3WNlkg6qMmsNzgUcDOd1F7a9o-C7F7e~yq4S3IYXAUXY8DgxapgtzkpavCzdS-OtC5haNBV6Kb~WQ-LuJgsRoxR5Tw__%22%7D)
 - Turn on the Soldering Station and set the temperature to 700°F 
 - 
 
