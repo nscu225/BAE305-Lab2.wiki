@@ -7,22 +7,27 @@ February 10, 2025
 # Summary
 The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. At the end of this lab, we successfully operated different electronics and recorded data for various components.
 
-# Materials
+# Materials DONE
 *  A Soldering Station
 *  A Small Piece of Solder
-*  Resistors: 1 k&Omega;, 2.2 k&Omega;
+*  Resistors: 1 k&Omega;, 2 x 2.2 k&Omega;, 4.7 k&Omega;, 5.1 k&Omega;, 6.8 k&Omega;, 15 k&Omega;, 220 k&Omega;
 
 
 # Assembly Procedures
 
-1. We verified the resistance of the four given resistors
+Objective 1:
+1. We verified the resistance of 1 k&Omega;, 2.2 k&Omega;, and 5.1 k&Omega; resistors
 - Turn on the Fluke DMM
 - Connect the positive and common leads to each side of the resistor
 - Read and record the value displayed in Ohms
 
-2. We set the Fluke DMM to read capacitance (F) and repeated step 1
+2. We built the given circuit using the soldering kit
+- Place the resistors in the breadboard to mimic the circuit below
+![circuit image](https://imagekit.io/tools/asset-public-link?detail=%7B%22name%22%3A%22Picture1.jpg%22%2C%22type%22%3A%22image%2Fjpeg%22%2C%22signedurl_expire%22%3A%222028-02-06T23%3A56%3A04.156Z%22%2C%22signedUrl%22%3A%22https%3A%2F%2Fmedia-hosting.imagekit.io%2F%2F551bf0ad3c744418%2FPicture1.jpg%3FExpires%3D1833494164%26Key-Pair-Id%3DK2ZIVPTIP2VGHC%26Signature%3DI3QOCLascKitvdTT83h73N9MYbzVZRyMxYf~XO98CchXbn906I~nJAAf9p01DGCfyef5ZhwVihAKz~NWf6s0O9YegMrLGE4mzuthWzFcUPZZ~IpwrAGFCY7QGy5zhTEIu8zO2E7HnHV4WQbZDJVustr-6gBnPGa9Y-6WipxrisZOnusZCxh4vogxxOvYXqRYL2LQf1SA9hcqOdqZYN4jTkVPfq~XuWNS6~3wH779LufMEDW5~sRz8~FvZJMq3WNlkg6qMmsNzgUcDOd1F7a9o-C7F7e~yq4S3IYXAUXY8DgxapgtzkpavCzdS-OtC5haNBV6Kb~WQ-LuJgsRoxR5Tw__%22%7D)
+- Turn on the Soldering Station and set the temperature to 700°F 
+- 
 
-3. We compared the voltage on the DMM to the voltage on the Power Supply
+2. We compared the voltage on the DMM to the voltage on the Power Supply
 - Plug in and turn on the DC Power Supply
 - Set the main output current to the minimum
 - Set the voltage to +1.5V, then +7.0V, and then +12.0V
@@ -37,11 +42,9 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 ![](https://media-hosting.imagekit.io//026a0ffcc01a4a6f/IMG_5538.jpg?Expires=1833248909&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=2m3s4oFSyXWc~-FbbUQGCLlg34SO-JQtlqwot4o2t2F--E-4YgsxdjDxqeOuKsls4DdYfdtR8tMg4VPkqaKTPUAP3yFahxkSuI2SYyR0CiNjyl~Lk8TZvh57~103IST1gsw3BLuNCrrUxrP2kQl~1nfEoQ0iAloua5dOuOxE4NuujxdNVvR0o8YUihpexqzDXCPayVSNwv~icdGYEvvYgUpgGVmVyqCF8YYQOlKNDZS3-uU0rljB9vWhndcG4sAwbJ8v2f0OLsv6pVYi45n12nS-3KygbXEH6LGOQNusp87OOz1-gyOIctuYstVSGtDjX1F9XUMfCXJCAQGVmuaMXg__)
 - Measure the amplitude and frequency of the wave using 4 different methods: Counting squares on the O-Scope, Using the moveable cursors on the O-Scope, Using the measurement feature on the O-Scope, and using the Fluke DMM.
 
-# Test Equipment
+# Test Equipment DONE
 1. Digital Multimeter
-2. Oscilloscope
-3. Function Generator
-4. DC Power Supply
+2. DC Power Supply
 
 # Test Procedures
 * Determine the color code, expected resistance and tolerance, and maximum and minimum values. In addition, measure the resistance of the resistor using the DMM. Summarize the results in a table. 
