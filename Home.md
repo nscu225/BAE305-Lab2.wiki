@@ -4,8 +4,8 @@ By: Kynady Thomas and Natalie Cupples
 
 February 10, 2025
 
-# Summary
-The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. At the end of this lab, we successfully operated different electronics and recorded data for various components.
+# Summary DONE
+The goal of this lab was to understand basic laws (Kirchhoff's Voltage Law (KVL), Kirchhoff's Current Law (KCL), and Ohm's Law) by building and analyzing electrical circuits. To do this, we copied a series circuit diagram and soldered the wires to a breadboard, taking measurements before and after. We also made a prototype parallel circuit to verify KVL and KCL, both which can be simplified using Thevenin's and superposition theorems. By the end of this lab, we successfully built and soldered an electrical circuit and calculated/recorded data for various components.
 
 # Materials DONE
 *  A Soldering Station
@@ -18,14 +18,14 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 # Assembly Procedures
 
 Objective 1:
-1. We verified the resistance of 1 k&Omega;, 2.2 k&Omega;, and 5.1 k&Omega; resistors
+1.1. We verified the resistance of 1 k&Omega;, 2.2 k&Omega;, and 5.1 k&Omega; resistors
 - Turn on the Fluke DMM
 - Connect the positive and common leads to each side of the resistor
 - Read and record the value displayed in Ohms
 
-2. We built the given circuit using the soldering kit
+1.2. We built the given series circuit using the soldering kit
 - Place the resistors in the breadboard to mimic the circuit below
-PLACE CIRCUIT IMAGE
+![](https://media-hosting.imagekit.io//3f82b2ab67b442f7/Picture1.jpg?Expires=1833637590&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=iNv2zac4SSVxKydbygHBGx8SpQ0KB8PCK6HMOOXqp93Xzk7ig3PrAoxdPdXf1~nEzZrSNxnYvNVKWFky7lmipjrJOJgNUtnFG~HfB4OtYETitathcdYrq4U8g9terSim97I8xLY5WicsNNXsP1-y5v1RFxQVXS~3io4HoE6utfNF5ASYqTzflGOQGVHWJkmUtxPsx9NWhEdF8S63ZnfMcIAJoTeJb6Fyc33VE0oYxFILX9IetLVW-iscnXboz7ha8YNpRj7HCRD3yYlhEccJTsPXH9OmMsqEa4gAaaAwh3p4VoYakUEbfP04ObBYIRq~-G9id1Y-niXMgcvayqNmkA__)
 - Turn on the Soldering Station and set the temperature to 700°F 
 - Once heated, wipe the iron on a wet sponge to clean
 - Flip the breadboard over so the resistor wires are exposed
@@ -33,20 +33,25 @@ PLACE CIRCUIT IMAGE
 - Repeat this over each wire until all components are soldered onto the board
 
 Objective 2:
-1. We compared the voltage on the DMM to the voltage on the Power Supply
-- Plug in and turn on the DC Power Supply
-- Set the main output current to the minimum
-- Set the voltage to +1.5V, then +7.0V, and then +12.0V
-- Set the front dial to read DC voltage
-- Measure each set of the voltages using the DMM (see image below)
- ![](https://media-hosting.imagekit.io//884af86395f546c8/IMG_5534.jpg?Expires=1833245721&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XJbngwOE71kg3oJ34onGq5LDoxu~0J5GUpjcj0vnxj-vhe6XkyJx8nnBsrppF0MkJImGDdJEjQk8pjA53J-gvBqHY6yOvtJnb2HujUUoEDa-zuiAxJVdtoytB8SsRD1SRtgbwwMjOEpyY5yeWknYqtzBqeQZOXQZhPSKaOclOY5jtEU95f7ejhyhmkyYx6HeD4I6IqQQhshjTDNEE2K6WdGOHy-MzUKHp61sv-ymi5wzw8v09fTOxlxyxAVtDl0j-cO-4n4TfERdWk7RADIcp-P2qc2QM3iIIleSUlngMzYnczy4eMpTRIxdqbICMfq8sc7BVssHOe~4kqn4g4~4SA__)
-- Measure the value of the 3.3V/5.0V and 12V outputs and record
+2.1. We measured the voltage drop across each resistor and the current in the series circuit
+- Plug in and turn on the DC Power Supply and set at 10VDC
+- Measure the voltage of each resistor using the DMM and record the drop value
+- Switch the DMM to DC and to read mA
+- Connect the DMM leads in series with the circuit and record the current value
 
-4. Observe the signal on the oscilloscope
-- Connect a 10 k&Omega; resistor to the Function Generator
-- Set the Function Generator to produce a 2kHz sine wave with maximum amplitude (see image below)
-![](https://media-hosting.imagekit.io//026a0ffcc01a4a6f/IMG_5538.jpg?Expires=1833248909&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=2m3s4oFSyXWc~-FbbUQGCLlg34SO-JQtlqwot4o2t2F--E-4YgsxdjDxqeOuKsls4DdYfdtR8tMg4VPkqaKTPUAP3yFahxkSuI2SYyR0CiNjyl~Lk8TZvh57~103IST1gsw3BLuNCrrUxrP2kQl~1nfEoQ0iAloua5dOuOxE4NuujxdNVvR0o8YUihpexqzDXCPayVSNwv~icdGYEvvYgUpgGVmVyqCF8YYQOlKNDZS3-uU0rljB9vWhndcG4sAwbJ8v2f0OLsv6pVYi45n12nS-3KygbXEH6LGOQNusp87OOz1-gyOIctuYstVSGtDjX1F9XUMfCXJCAQGVmuaMXg__)
-- Measure the amplitude and frequency of the wave using 4 different methods: Counting squares on the O-Scope, Using the moveable cursors on the O-Scope, Using the measurement feature on the O-Scope, and using the Fluke DMM.
+2.2. We verified the resistance of the remaining resistors
+- Turn on the Fluke DMM
+- Connect the positive and common leads to each side of the resistor
+- Read and record the value displayed in Ohms
+
+2.3 We built a parallel circuit and took various measurements
+- Using the diagram below, create a similar circuit using all of the given resistors
+![](https://media-hosting.imagekit.io//480b29d80be84105/Picture1.jpg?Expires=1833637644&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=EB8MNl2dAFabA--zz2F0O2Gnbz~Z~aCXRcEGCYbEF3o4ev9~XsTN34eapfXTzcuW5GMlRP36VnsYi5mDD48fVpei84GZ51umj85~gvVxcEOiuRTc1P0OBZDUDkarHhZLcBtFq~TF496Ww~nGOeTj2byvUFrVzxMT09by7SwzeIG-6Sc8HxLE8dT7JspU1CTOV2xjKivgUitgZEh0PSyOPFvMmBytFbcigoYPzPGSpEej-FlqrItTZpOcbtzAA6w69EZPxF8RY2IeHZ~Vt4d5klg2NjcOfDNg8gSiVKZBwN3ThDyRxgfPepwpGHLQpwk1KcXsfdsjM6zJU97yt3zMNQ__)
+- Repeat Step 2.1 and measure/record the voltage drop and current across R5 (2.2 k&Omega;)
+- Remove R5 from the circuit
+- Measure the currents through the circuits after R1 (4.7 k&Omega;), before R2 (6.8 k&Omega;), and before R4(220 k&Omega;)
+- Repeat Step 2.1 and measure/record the voltage drop across all resistors
+
 
 # Test Equipment DONE
 1. Digital Multimeter
