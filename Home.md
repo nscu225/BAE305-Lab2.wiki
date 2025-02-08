@@ -10,7 +10,9 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 # Materials DONE
 *  A Soldering Station
 *  A Small Piece of Solder
+*  A Breadboard
 *  Resistors: 1 k&Omega;, 2 x 2.2 k&Omega;, 4.7 k&Omega;, 5.1 k&Omega;, 6.8 k&Omega;, 15 k&Omega;, 220 k&Omega;
+*  Small wires for connecting components
 
 
 # Assembly Procedures
@@ -23,11 +25,15 @@ Objective 1:
 
 2. We built the given circuit using the soldering kit
 - Place the resistors in the breadboard to mimic the circuit below
-![]( https://imagekit.io/tools/asset-public-link?detail=%7B%22name%22%3A%22Picture1.jpg%22%2C%22type%22%3A%22image%2Fjpeg%22%2C%22signedurl_expire%22%3A%222028-02-06T23%3A56%3A04.156Z%22%2C%22signedUrl%22%3A%22https%3A%2F%2Fmedia-hosting.imagekit.io%2F%2F551bf0ad3c744418%2FPicture1.jpg%3FExpires%3D1833494164%26Key-Pair-Id%3DK2ZIVPTIP2VGHC%26Signature%3DI3QOCLascKitvdTT83h73N9MYbzVZRyMxYf~XO98CchXbn906I~nJAAf9p01DGCfyef5ZhwVihAKz~NWf6s0O9YegMrLGE4mzuthWzFcUPZZ~IpwrAGFCY7QGy5zhTEIu8zO2E7HnHV4WQbZDJVustr-6gBnPGa9Y-6WipxrisZOnusZCxh4vogxxOvYXqRYL2LQf1SA9hcqOdqZYN4jTkVPfq~XuWNS6~3wH779LufMEDW5~sRz8~FvZJMq3WNlkg6qMmsNzgUcDOd1F7a9o-C7F7e~yq4S3IYXAUXY8DgxapgtzkpavCzdS-OtC5haNBV6Kb~WQ-LuJgsRoxR5Tw__%22%7D)
+PLACE CIRCUIT IMAGE
 - Turn on the Soldering Station and set the temperature to 700°F 
-- 
+- Once heated, wipe the iron on a wet sponge to clean
+- Flip the breadboard over so the resistor wires are exposed
+- Take your soldering wire and touch to the iron until a small bead forms
+- Repeat this over each wire until all components are soldered onto the board
 
-2. We compared the voltage on the DMM to the voltage on the Power Supply
+Objective 2:
+1. We compared the voltage on the DMM to the voltage on the Power Supply
 - Plug in and turn on the DC Power Supply
 - Set the main output current to the minimum
 - Set the voltage to +1.5V, then +7.0V, and then +12.0V
