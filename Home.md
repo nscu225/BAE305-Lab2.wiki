@@ -86,44 +86,69 @@ Part 2- Parallel Circuit
 3.Compare with previously measured results for IL and VL.
 
 # Test Results
-The results obtained for step 1 of this lab are shown in the table below.
+Part 1-Series Circuit
+Table 1-Resistance Through Each Resistor
+<html>
+<body>
+<!--StartFragment-->
+  | Measured
+-- | --
+Voltage drop across Resistor 1 | 1.22V
+Voltage drop across Resistor 2 | 2.684V
+Voltage drop across Resistor 3 | 6.08V
+Current through the circuit | 1.23mA
 
-**Table 1-Resistor Values Table**
-|Color Code|Expected Value (&Omega;)|Maximum Value (&Omega;)|Minimum Value (&Omega;)|Measured Value (&Omega;)|
-|----------|----------|----------|----------|----------|
-|Red-Red-Gold-Gold|2.2+/-5%|2.31|2.09|2.2|
-|Brown-Black-Brown-Gold|100+/-5%|105|95|99|
-|Red-Red-Orange-Gold|3.3k+/-5%|3.465k|3.135k|3.3k|
-|Red-Red-Green-Gold|2.2x10^6+/-5%|2.31x10^6|2.09x10^6|2.22x10^6|
-   
-2. The results obtained for step 2 of this lab are shown in the table below.
+<!--EndFragment-->
+</body>
+</html>
+Table 1: Displays the measured voltage through each resistor and current through the circuit found in Objective 2 Part 1.
 
-**Table 2-Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|100|x|No|
-|0.001|0.0041|Yes|
-|2.2x10^-5|4.1x10^-4|No|
-|1|1.25|Yes|
+Table 2-Measured Load Voltage and Current
+<html>
+<body>
+<!--StartFragment-->
+  | Measured
+-- | --
+VL (voltage across R5/RL) | 3.551 V
+IL (current through R5/RL) | 1.65 mA
 
-3. The results obtained for step 3 of this lab are shown in the table below.
+<!--EndFragment-->
+</body>
+</html>
+Table 2: Displays the measured voltage across R5 and the current through R5.
 
-**Table 3-Voltages Connected to Power Supply**
-|Expected Value (V)|Measured Value (V)|3.3/5V Output (V)|12V Output (V)|
-|----------|----------|----------|----------|
-|+1.5|1.503|5.18|11.99|
-|+7|7.0|5.18|11.99|
-|+12|12.0|5.18|11.99|
+Table 3-Currents Comparison
+<html>
+<body>
+<!--StartFragment-->
+Current | Measured Currents | Calculated Currents
+-- | -- | --
+I1(IR1) | 0.51 mA | 0.485 mA
+I2(IR2) | 0.46 mA | 0.441 mA
+I3 (IR4) | 0.06 mA | 0.041 mA
 
-4. The results obtained for step 4 of this lab are shown in the table below.
+<!--EndFragment-->
+</body>
+</html>
+Table 3: Displays the measured and calculated currents without R5 in the circuit.
 
-**Table 4-Voltages Connected to Power Supply**
-|Method of Measurement|Measured Amplitude (V)|Measured Frequency (kHz)|
-|----------|----------|----------|
-|Counting Squares|6.25|2.1|
-|Moveable Cursors|6.56|2.27|
-|Measurement Features|6.5|2.26|
-|Fluke DMM|4.38|2.26|
+Table 4-Voltages Comparison
+<html>
+<body>
+<!--StartFragment-->
+Voltage | Measured Magnitude | Calculated Voltages
+-- | -- | --
+V1 | 2.278 V | 2.3 V
+V2 | 3.002 V | 3 V
+V3 | 6.71 | 6.9 V
+V4(same as V5) NO | 9.71 V | 10 V
+
+<!--EndFragment-->
+</body>
+</html> 
+Table 4: Displays the voltage drop across all resistors.
+
+Table 5-Thevenin-Norton Equivalents
 
 # Discussion
 We were able to determine that all resistors fell within the tolerance as shown in Table 1. We initially found that Resistor 1 did not fall within the tolerance due to the resistance in the cables of the DMM. However, after finding the resistance in the cables by connecting the leads of the DMM, we found that Resistor 1 fell within the tolerance. We also found that the electrolytic capacitor was unable to be measured using the DMM. We estimated it to be 1*10^-4 F, however, the DMM displayed an "Out of Range" message. We were able to determine that the meter on the D.C. Power Supply was approximately the same value that was measured by the DMM as shown in Table 3. However, we attributed this almost negligible difference to resistances in the cables of the DMM. The function generator was set to produce a 2kHz sine wave and was observed via oscilloscope. The amplitude and frequency of the sine wave were measure 4 ways, as outlined in Test Procedures. We found that the frequency measurement was relatively consistent (approximately 2.2 kHz). Methods 1-3 of measuring the amplitude of the sine wave were similar, but method 4 resulted in a slightly different value. The DMM uses RMS or root mean square to calculate amplitude. This means that the measured amplitude was divided by the square root of two, which resulted in a slightly lower value of 4.38V.
