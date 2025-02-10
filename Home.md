@@ -86,69 +86,35 @@ Part 2- Parallel Circuit
 3.Compare with previously measured results for IL and VL.
 
 # Test Results
-Part 1-Series Circuit
-Table 1-Resistance Through Each Resistor
-<html>
-<body>
-<!--StartFragment-->
-  | Measured
--- | --
-Voltage drop across Resistor 1 | 1.22V
-Voltage drop across Resistor 2 | 2.684V
-Voltage drop across Resistor 3 | 6.08V
-Current through the circuit | 1.23mA
+**Table 1-Resistance Through Each Resistor**
 
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/user-attachments/assets/ef8939dd-f4a8-49d1-9879-ff9eb0ec49f9)
+
 Table 1: Displays the measured voltage through each resistor and current through the circuit found in Objective 2 Part 1.
 
-Table 2-Measured Load Voltage and Current
-<html>
-<body>
-<!--StartFragment-->
-  | Measured
--- | --
-VL (voltage across R5/RL) | 3.551 V
-IL (current through R5/RL) | 1.65 mA
+**Table 2-Measured Load Voltage and Current**
 
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/user-attachments/assets/5a87a667-67d2-4c97-9238-f266439c5505)
+
 Table 2: Displays the measured voltage across R5 and the current through R5.
 
-Table 3-Currents Comparison
-<html>
-<body>
-<!--StartFragment-->
-Current | Measured Currents | Calculated Currents
--- | -- | --
-I1(IR1) | 0.51 mA | 0.485 mA
-I2(IR2) | 0.46 mA | 0.441 mA
-I3 (IR4) | 0.06 mA | 0.041 mA
+**Table 3-Currents Comparison**
 
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/user-attachments/assets/3ddd8d5d-6e5d-4de9-a1a7-6ba2d4b887b8)
+
 Table 3: Displays the measured and calculated currents without R5 in the circuit.
 
-Table 4-Voltages Comparison
-<html>
-<body>
-<!--StartFragment-->
-Voltage | Measured Magnitude | Calculated Voltages
--- | -- | --
-V1 | 2.278 V | 2.3 V
-V2 | 3.002 V | 3 V
-V3 | 6.71 | 6.9 V
-V4(same as V5) NO | 9.71 V | 10 V
+**Table 4-Voltages Comparison**
 
-<!--EndFragment-->
-</body>
-</html> 
+![image](https://github.com/user-attachments/assets/f91ab15b-487a-40b1-8359-7c143d3bbc53)
+
 Table 4: Displays the voltage drop across all resistors.
 
-Table 5-Thevenin-Norton Equivalents
+**Table 5-Thevenin-Norton Equivalents**
+
+![image](https://github.com/user-attachments/assets/7ad3f752-e217-47b4-ac98-5ebb75643d19)
+
+Table 5: Displays calculated and measured voltages, currents, and resistance using Thevenin's theorem
 
 # Discussion
 
