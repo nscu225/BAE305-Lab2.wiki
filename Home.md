@@ -58,15 +58,32 @@ Objective 2:
 2. DC Power Supply
 
 # Test Procedures
-* Determine the color code, expected resistance and tolerance, and maximum and minimum values. In addition, measure the resistance of the resistor using the DMM. Summarize the results in a table. 
-* Measure the capacitance of each capacitor by first estimating the value and then measuring the actual value using the DMM.
-* Plug in the D.C. Power Supply and turn it on. Identify the settings, knobs, and display values. Set the main output current to 0.25 A and set the voltage to +1.5V, then +7V, and then +12V. Measure each voltage using the DMM. 
-* Repeat previous step in the 3.3/5V and 12V outputs.
-* Connect a 10k resistor to the output of the Function Generator to produce a 2kHz sine wave of maximum amplitude and observe the signal using the oscilloscope. Measure the amplitude and frequency of the wave the following ways:
-1. "Counting Squares" on the oscilloscope screen.
-2. Using the moveable cursors on the oscilloscope.
-3. Using the measurement features of the oscilloscope.
-4. Using the DMM.
+Objective 1
+Part 1- Series Circuit
+1. Verify the resistor values using the DMM by placing the leads in parallel with the resistor being measured.
+2. Build the circuit shown in Figure 1 by soldering the components to a solder breadboard. Set the Soldering iron to approximately 730 deg F.
+Objective 2
+Part 1- Series Circuit
+1. Set the DC Power Supply to 10V and connect it to the circuit.
+2. Using the DMM, measure the voltage drop across each resistor by placing the probes in parallel with the resistor. Make sure the DMM is set to measure DC voltage.
+3.Measure the current in the circuit by placing the leads in series with the component being measured. 
+4. Record each result in a table.
+Part 2- Parallel Circuit
+2.1-KCL
+1. Use the DMM to measure the resistance in each resistor by placing the leads in parallel with the resistor.
+2. Build the circuit shown in Figure 2 on a prototyping breadboard.
+3. Verify that the DC Power Supply is within 0.1V of the stated voltage (10V).
+4. Using the DMM, measure and record the voltage drop across R5 by placing the leads in parallel with the resistor.
+5. Using the DMM, measure and record the current through R5 by placing the leads in series with the resistor.
+6. Remove R5 and verify the the circuit looks like the circuit shown in Figure 3. 
+7. Measure and record the currents I1, I2, and I3 without R5 in the circuit using the DMM. Make sure to take into account the direction of the current flows. 
+2.2-KVL
+1. Begin with R5 still removed.
+2. Measure and record the voltage drop across all resistors (R1, R2, R3, and R4) using the DMM.
+2.3-Thevenin
+1. Thevenin's Theorem states that all linear circuits can be expressed with one equivalent voltage source and one equivalent resistance.
+2. Calculate RTH, VTH, IN, VL, and IL using the previously measured values for R1, R2, R3, and R4. 
+3.Compare with previously measured results for IL and VL.
 
 # Test Results
 The results obtained for step 1 of this lab are shown in the table below.
