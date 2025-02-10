@@ -1,4 +1,4 @@
-# Laboratory Report for Lab 2 of BAE305 Spring 2024
+# Laboratory Report for Lab 2 of BAE305 Spring 2025
 # Lab 2 – For Good Measure
 By: Kynady Thomas and Natalie Cupples
 
@@ -85,7 +85,7 @@ Part 2- Parallel Circuit
 2. Calculate RTH, VTH, IN, VL, and IL using the previously measured values for R1, R2, R3, and R4. 
 3.Compare with previously measured results for IL and VL.
 
-# Test Results
+# Test Results DONE
 **Table 1-Resistance Through Each Resistor**
 
 ![image](https://github.com/user-attachments/assets/ef8939dd-f4a8-49d1-9879-ff9eb0ec49f9)
@@ -116,8 +116,8 @@ Table 4: Displays the voltage drop across all resistors.
 
 Table 5: Displays calculated and measured voltages, currents, and resistance using Thevenin's theorem
 
-# Discussion
+# Discussion DONE
+Using the measured resistors and currents, we calculated the power dissipated by each resistor. We found that Resistor 1 dissipates 0.00122 W, Resistor 2 dissipates 0.00144 W, Resistor 3 dissipates 0.00317 W, and Resistor 4 dissipates 0.000792 W. The power in is not equal to the power out. This is due to some power being dissipated through the resistance in each resistor. In addition, we found that the Thevenin current is equal to the current through the load, Resistor 5. We calculated the Thevenin current to be 1.65 mA, which is what we measured the current through the load to be.
 
-
-# Conclusion
-In summary, all of the resistors fell in tolerance after taking into account the resistance in the cables of the DMM. Two of the four capacitors were measured to be what they were estimated to be. Capacitor 1 displayed an "out of range" message on the DMM when the measurement was taken. We discovered that the D.C. Power Supply supplies approximately the voltage and current that it is set to. We used four methods to determine the amplitude and frequency and found that the four methods produced similar measurements. Three of the four methods used to measure amplitude produced similar measurements with the other producing a smaller amplitude due to RMS. We found that using the measurement features on the oscilloscope was the most efficient way to measure amplitude and frequency.
+# Conclusion DONE
+In summary, we found that the current through the load is equal to the Thevenin current. In addition, the resistors in the circuit dissipates a very small amount of power through the circuit. We also found that the measured voltages were close to the calculated values, but not equal. We attribute this to the voltage drop across each resistor. We found the same pattern with the currents across each resistor. Overall, we were able to confirm the validity of KVL laws, KCL laws, Thevenin's Theorem, and Superposition Theorem.
