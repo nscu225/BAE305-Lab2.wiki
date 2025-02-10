@@ -57,7 +57,7 @@ Objective 2:
 1. Digital Multimeter
 2. DC Power Supply
 
-# Test Procedures
+# Test Procedures DONE
 Objective 1
 Part 1- Series Circuit
 1. Verify the resistor values using the DMM by placing the leads in parallel with the resistor being measured.
